@@ -1,4 +1,9 @@
-# E-mail Verifier
+# E-mail Verifier | Python GUI, DNS MX & SMTP Contact Quality Checks
+
+**GOVIND AI LABS — Govind Singh Kushwah**
+
+[Explore the public project directory](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md)
+
 
 A Python desktop utility by Govind Singh Kushwah for authorized contact-data quality checks.
 
@@ -35,3 +40,7 @@ SMTP acceptance does not prove mailbox existence, ownership or deliverability. C
 ## Validation roadmap
 
 Source and documentation inspected; no fresh desktop or live network test performed. Next steps: mock DNS/SMTP tests, safer GUI threading, and a synthetic demonstration. This is a conventional utility, not an autonomous AI agent.
+
+## Related work
+
+Authorized contact data quality and email syntax/DNS/SMTP diagnostics for Python desktop workflows. SMTP response is not verified mailbox ownership or deliverability. See the [GOVIND AI LABS portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md) for related projects, reproducible examples and documented limitations.
