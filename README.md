@@ -44,3 +44,7 @@ Source and documentation inspected; no fresh desktop or live network test perfor
 ## Related work
 
 Authorized contact data quality and email syntax/DNS/SMTP diagnostics for Python desktop workflows. SMTP response is not verified mailbox ownership or deliverability. See the [GOVIND AI LABS portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md) for related projects, reproducible examples and documented limitations.
+
+## Export safety
+
+CSV fields starting with formula-like characters or leading tab/newline characters are prefixed with an apostrophe to reduce spreadsheet formula injection risk. This intentionally changes those exported field values. Treat all untrusted CSV files as data; behavior varies by spreadsheet application. No real contact records are used in tests.

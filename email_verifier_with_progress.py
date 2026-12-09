@@ -82,12 +82,20 @@ def verify_emails(file_path, status_label):
         results.append((email, status))
     return results
 
+def csv_text(value):
+    # Keep spreadsheet-formula-like untrusted input as literal text.
+    if isinstance(value, str) and (value.startswith(('\t', '\r', '\n')) or
+                                   value.lstrip().startswith(('=', '+', '-', '@'))):
+        return "'" + value
+    return value
+
+
 def save_results(results, out_file):
     with open(out_file, 'w', newline='', encoding='utf-8') as csvfile:
         writer = csv.writer(csvfile)
         writer.writerow(["Email", "Status"])
         for row in results:
-            writer.writerow(row)
+            writer.writerow([csv_text(value) for value in row])
 
 def start_verification_thread():
     threading.Thread(target=start_verification).start()
