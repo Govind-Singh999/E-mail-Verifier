@@ -110,17 +110,25 @@ def start_verification():
     else:
         status_label.config(text="Verification cancelled.")
 
-root = tk.Tk()
-root.title("Email Verifier")
-root.geometry("350x180")
+root = None
+status_label = None
 
-label = tk.Label(root, text="Email Verifier with SMTP Check", font=("Arial", 12))
-label.pack(pady=10)
+def main():
+    global root, status_label
+    root = tk.Tk()
+    root.title("Email Verifier")
+    root.geometry("350x180")
 
-btn = tk.Button(root, text="Start Verification", command=start_verification_thread)
-btn.pack(pady=5)
+    label = tk.Label(root, text="Email Verifier with SMTP Check", font=("Arial", 12))
+    label.pack(pady=10)
 
-status_label = tk.Label(root, text="", fg="blue")
-status_label.pack(pady=10)
+    btn = tk.Button(root, text="Start Verification", command=start_verification_thread)
+    btn.pack(pady=5)
 
-root.mainloop()
+    status_label = tk.Label(root, text="", fg="blue")
+    status_label.pack(pady=10)
+
+    root.mainloop()
+
+if __name__ == "__main__":
+    main()
